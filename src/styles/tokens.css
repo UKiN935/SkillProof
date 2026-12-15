@@ -1,0 +1,73 @@
+:root {
+  /* Dark Theme Tokens (Default) */
+  --bg-app: #090B10;
+  --bg-sidebar: #0D1017;
+  --bg-surface: #11151D;
+  --bg-elevated: #171C26;
+  --bg-hover: #1C2330;
+  --bg-active: #212938;
+
+  --border-subtle: #252C39;
+  --border-strong: #343D4D;
+  --border-accent: rgba(100, 135, 255, 0.4);
+
+  --text-primary: #F3F5F9;
+  --text-secondary: #A3ADBD;
+  --text-muted: #778397;
+
+  --accent-blue: #6487FF;
+  --accent-blue-hover: #7998FF;
+  --accent-blue-glow: rgba(100, 135, 255, 0.2);
+  --accent-violet: #A78BFA;
+  --accent-cyan: #64D8E8;
+
+  --status-success: #55C99A;
+  --status-success-bg: rgba(85, 201, 154, 0.12);
+  --status-warning: #E7B96A;
+  --status-warning-bg: rgba(231, 185, 106, 0.12);
+  --status-error: #F07883;
+  --status-error-bg: rgba(240, 120, 131, 0.12);
+  --status-info: #6487FF;
+  --status-info-bg: rgba(100, 135, 255, 0.12);
+
+  --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.5), 0 1px 3px 0 rgba(0, 0, 0, 0.3);
+  --shadow-dropdown: 0 12px 32px -4px rgba(0, 0, 0, 0.6), 0 0 0 1px #252C39;
+  --shadow-modal: 0 24px 48px -12px rgba(0, 0, 0, 0.8), 0 0 0 1px #343D4D;
+}
+
+html.light {
+  /* Light Theme Tokens */
+  --bg-app: #F7F9FC;
+  --bg-sidebar: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F1F4F9;
+  --bg-hover: #E8EDF5;
+  --bg-active: #DFE5F0;
+
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --border-accent: rgba(79, 110, 246, 0.4);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --accent-blue: #3B66F5;
+  --accent-blue-hover: #2E55DE;
+  --accent-blue-glow: rgba(59, 102, 245, 0.15);
+  --accent-violet: #8B5CF6;
+  --accent-cyan: #0EA5E9;
+
+  --status-success: #16A34A;
+  --status-success-bg: rgba(22, 163, 74, 0.1);
+  --status-warning: #D97706;
+  --status-warning-bg: rgba(217, 119, 6, 0.1);
+  --status-error: #DC2626;
+  --status-error-bg: rgba(220, 38, 38, 0.1);
+  --status-info: #3B66F5;
+  --status-info-bg: rgba(59, 102, 245, 0.1);
+
+  --shadow-card: 0 2px 10px -1px rgba(0, 0, 0, 0.06), 0 1px 3px 0 rgba(0, 0, 0, 0.04);
+  --shadow-dropdown: 0 10px 25px -3px rgba(0, 0, 0, 0.1), 0 0 0 1px #E2E8F0;
+  --shadow-modal: 0 20px 40px -10px rgba(0, 0, 0, 0.15), 0 0 0 1px #CBD5E1;
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sess-1793211416298",
+    "token": "a16095d2c9d6447a76a8538b5cd83aec76d6c9ca4939e1e855f8f51a4d5fad64",
+    "userId": "user-1793211416223-4b4b",
+    "createdAt": "2026-10-28T18:16:56.298Z",
+    "expiresAt": "2026-10-29T18:16:56.298Z"
+  },
+  {
+    "id": "sess-1793211416262",
+    "token": "c7257f4c63f352a32bf119d3f6e28a32e104e780ca74384f5e88d07eb8ca9a3c",
+    "userId": "user-1793211416223-4b4b",
+    "createdAt": "2026-10-28T18:16:56.262Z",
+    "expiresAt": "2026-10-29T18:16:56.262Z"
+  },
+  {
+    "id": "sess-1793211327574",
+    "token": "4addd06003484dbcee25b587a41063910881e973bb1729fc9954e2ea09ae83d3",
+    "userId": "user-1793211327499-18a5",
+    "createdAt": "2026-10-28T18:15:27.574Z",
+    "expiresAt": "2026-10-29T18:15:27.574Z"
+  },
+  {
+    "id": "sess-1793211327536",
+    "token": "a9d09f31d0aeb8f3e9145ff7327b6ed82506517f84a89f03bccc356b73f730ef",
+    "userId": "user-1793211327499-18a5",
+    "createdAt": "2026-10-28T18:15:27.536Z",
+    "expiresAt": "2026-10-29T18:15:27.536Z"
+  },
+  {
+    "id": "sess-1793211103026",
+    "token": "05de83054789320551f2d93061ac7a796bba302d23e3435321bf20e620ccf7ee",
+    "userId": "user-1793211102952-c124",
+    "createdAt": "2026-10-28T18:11:43.026Z",
+    "expiresAt": "2026-10-29T18:11:43.026Z"
+  },
+  {
+    "id": "sess-1793211102990",
+    "token": "2be5dff975e74ae6e37d471bccd2ead2b2cfb744370038892bca47e2e26ee74f",
+    "userId": "user-1793211102952-c124",
+    "createdAt": "2026-10-28T18:11:42.990Z",
+    "expiresAt": "2026-10-29T18:11:42.990Z"
+  },
+  {
+    "id": "sess-demo-candidate",
+    "token": "demo-token-alex-candidate-st1",
+    "userId": "cand-1",
+    "createdAt": "2026-10-28T18:09:23.419Z",
+    "expiresAt": "2027-10-28T18:09:23.419Z"
+  },
+  {
+    "id": "sess-demo-reviewer",
+    "token": "demo-token-jordan-reviewer-st1",
+    "userId": "rev-1",
+    "createdAt": "2026-10-28T18:09:23.419Z",
+    "expiresAt": "2027-10-28T18:09:23.419Z"
+  },
+  {
+    "id": "sess-demo-recruiter",
+    "token": "demo-token-taylor-recruiter-st1",
+    "userId": "rec-1",
+    "createdAt": "2026-10-28T18:09:23.419Z",
+    "expiresAt": "2027-10-28T18:09:23.419Z"
+  },
+  {
+    "id": "sess-demo-admin",
+    "token": "demo-token-admin-st1",
+    "userId": "admin-1",
+    "createdAt": "2026-10-28T18:09:23.419Z",
+    "expiresAt": "2027-10-28T18:09:23.419Z"
+  }
+]
